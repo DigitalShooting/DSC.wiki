@@ -4,8 +4,8 @@
 ## Disziplinen
 Die Disziplin kann durch einen Klick auf "Disziplin/ Aktuelle Disziplin" gewechselt werden.
 
-Disziplin | Parts | Beschreibung
--  | - | -
+Disziplin | Parts | Beschreibung
+--- | --- | ---
 LG Training | Probe/ Match | Keine limitierung der Schüsse
 LG Training 5er | Probe/ Match | Keine limitierung der Schüsse/ 5er Serien
 LG Wettkampf | Probe/ Match | 40 Schuss Match/ 75 min
@@ -28,8 +28,8 @@ Probe ist erkennbar an der Farbigen oberen rechten Ecke, sowie an dem Label "Pro
 ## Bedienelement
 Folgende Tasten sind Belegt:
 
-Taste | Aktion
-- | -
+Taste | Aktion
+--- | --- | ---
 Probe/ Match | Schaltet auf den nächsten Part
 Neue Scheibe | Erzeugt eine neue Session mit dem gleichen Part Type
 Hoch | Wählt den vorhergehenden Schuss aus
@@ -49,4 +49,3 @@ Bitte für jeden Fehler ein paar Dinge notieren, unter anderem:
 - Reporduzierbar?
 
 Mail an: diana@janniklorenz.de
-
